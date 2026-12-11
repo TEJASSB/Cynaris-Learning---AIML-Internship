@@ -1,1 +1,1 @@
-# aiml-week1-project
+# CYNARIS-AIML INTERNSHIP
